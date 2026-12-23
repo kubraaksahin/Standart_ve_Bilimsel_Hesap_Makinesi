@@ -1,2 +1,2 @@
-# Gorsel_Prog_ODEV1
+# Gorsel_Prog
 Standart ve Bilimsel Hesap Makinesi 
